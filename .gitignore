@@ -1,0 +1,33 @@
+# Environnement Virtuel
+venv/
+env/
+ENV/
+.env
+
+# Python (Cache et Compilé)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Distribution / Packages
+dist/
+build/
+*.egg-info/
+
+# Base de Données & Logs
+*.log
+*.sqlite
+.db_cache/
+
+# Système (Mac/Windows)
+.DS_Store
+Thumbs.db
+
+# Fichiers de sortie du projet
+outputs/
+*.pdf
+*.json
